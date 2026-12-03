@@ -262,25 +262,58 @@ html.lenis, html.lenis body { height: auto; }
   .facts { grid-template-columns: minmax(0, 1fr); }
   .facts > div { padding: var(--space-md) 0; border-left: 0; border-top: 1px solid var(--color-rule); }
   .facts > div:first-child { border-top: 0; }
-  .program__head h2, .program__head .lead, .acts__head h2, .acts__head p { grid-column: 1 / -1; }
-  .rail-nav { grid-column: 1 / -1; justify-self: start; }
+  .program__head h2, .program__head .lead { grid-column: 1 / -1; }
+  .tabs { margin-top: var(--space-xl); }
+  /* Rail arrows sit beside the heading, so the cards start right under it. */
+  .acts__head { grid-template-columns: minmax(0, 1fr) auto; margin-bottom: var(--space-lg); }
+  .acts__head h2 { grid-column: 1; }
+  .rail-nav { grid-column: 2; justify-self: end; }
   .panel { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); }
   .panel__art { min-height: 0; }
   .rail { grid-auto-columns: minmax(15rem, 70%); }
   .visit__grid { grid-template-columns: minmax(0, 1fr); }
-  .voices__grid { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); }
+  /* Touch has no hover: each voice keeps its paper card so the three read as three, close together. */
+  .voices__grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-md); margin-inline: 0; }
+  .quote::after { opacity: 1; box-shadow: none; }
   .visit__card { margin-top: var(--space-2xl); }
   .footer__row { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 40rem) {
+  /* Phone rhythm: tighter section breathing room, so one thumb-scroll moves one idea. */
+  :root { --section-gap: 56px; --section-gap-s: 48px; }
+  .edge, .footer__edge { height: 32px; }
+  .brand img { width: 44px; }
+  .brand__name b { font-size: var(--text-md); }
+  .brand__name small { display: none; }
+  .hero__inner { padding-top: var(--space-lg); padding-bottom: var(--space-sm); }
+  .hero__copy { gap: var(--space-md); }
+  .hero h1 { font-size: clamp(2.25rem, 8.5vw + 0.6rem, 2.75rem); }
   .hero__scene { aspect-ratio: 6 / 5; }
   .hero__actions .btn { flex: 1 1 100%; }
-  .tabs { width: 100%; }
+  .hero__pause { right: var(--space-sm); bottom: var(--space-sm); min-height: 40px; padding: 0 var(--space-sm); font-size: var(--text-xs); background: color-mix(in oklab, var(--color-paper) 88%, transparent); }
+  .about__grid { row-gap: var(--space-xl); }
+  .about__statement { font-size: clamp(1.75rem, 6.5vw + 0.25rem, 2.25rem); }
+  .facts dd { font-size: var(--text-md); }
+  .tabs { width: 100%; margin-top: var(--space-lg); }
   .tabs [role="tab"] { flex: 1 1 auto; padding: 0 var(--space-sm); }
-  .rail { grid-auto-columns: minmax(14rem, 82%); }
-  .visit__sun { width: 96px; height: 96px; right: var(--space-md); top: calc(-1 * var(--space-xl) - var(--space-md)); }
-  .visit__card { padding: var(--space-2xl) var(--space-lg) var(--space-lg); }
-  .brand__name small { display: none; }
+  .panel { margin-top: var(--space-md); gap: var(--space-md); }
+  .panel__art { aspect-ratio: 3 / 2; }
+  .panel__text h3 { font-size: var(--text-xl); }
+  .panel__text p { font-size: var(--text-md); }
+  .rail { grid-auto-columns: minmax(14rem, 78%); padding-top: var(--space-xs); padding-bottom: var(--space-md); }
+  .voices__grid { margin-top: var(--space-lg); gap: var(--space-sm); }
+  .quote { gap: var(--space-sm); padding: var(--space-lg) var(--space-lg) var(--space-lg); }
+  .quote__mark { font-size: 4rem; }
+  .quote blockquote p { font-size: var(--text-lg); }
+  .visit__grid { gap: var(--space-md); }
+  .visit__actions { flex-direction: column; align-items: stretch; gap: var(--space-md); }
+  .visit__actions .link { align-self: flex-start; }
+  .visit__sun { width: 88px; height: 88px; right: var(--space-md); top: calc(-1 * var(--space-xl)); }
+  .visit__card { margin-top: var(--space-2xl); padding: var(--space-xl) var(--space-lg) var(--space-md); }
+  .footer__inner { gap: var(--space-xl); padding-top: var(--space-xl); }
+  .footer__row { gap: var(--space-lg); padding-top: var(--space-lg); }
+  .footer__badge { width: 60px; height: 60px; }
+  .footer__badge img { width: 42px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
