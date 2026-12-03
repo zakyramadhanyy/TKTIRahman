@@ -1,0 +1,65 @@
+/* Tokens: TKIT Ar-Rahman Saharjo. Brand hue 163 comes from the logo green, rgb(41 109 88). */
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 3.4vw + 0.75rem, 3.75rem); --text-display: clamp(2.75rem, 4.2vw + 1rem, 5rem);
+  --text-section: clamp(2.125rem, 2.4vw + 1.125rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* Interface: warm white paper, logo green as the one signal, sun yellow as the seal. */
+  --color-paper: oklch(98.4% 0.011 95);
+  --color-paper-2: oklch(95.6% 0.032 158);   /* Brand Soft: mint tint of the logo green */
+  --color-paper-3: oklch(95.8% 0.045 92);    /* Accent Warm: butter tint of the sun */
+  --color-ink: oklch(25% 0.032 163);
+  --color-ink-2: oklch(37% 0.035 163);
+  --color-muted: oklch(47% 0.03 163);
+  --color-rule: oklch(87% 0.025 158);
+  --color-accent: oklch(47.5% 0.078 163);    /* the logo green */
+  --color-accent-hover: oklch(40% 0.07 163);
+  --color-accent-ink: oklch(98.8% 0.008 95);
+  --color-focus: oklch(50% 0.15 160);
+  --color-deep: oklch(31% 0.05 163);         /* Brand Dark: footer ground */
+  --color-deep-ink: oklch(96% 0.015 120);
+  --color-deep-muted: oklch(85% 0.03 150);
+  --color-sun: oklch(86% 0.16 88);           /* the yellow stroke from the school's posters */
+  --color-sky: oklch(94.5% 0.03 222);        /* Accent Blue: hero sky */
+
+  /* Illustration palette: one coherent world, warm and soft. Used only inside the drawings. */
+  --il-sky-2: oklch(97% 0.018 222);
+  --il-cloud: oklch(99.2% 0.004 95);
+  --il-hill-1: oklch(86% 0.1 135);
+  --il-hill-2: oklch(76% 0.13 145);
+  --il-hill-3: oklch(55% 0.085 163);
+  --il-leaf: oklch(66% 0.14 142);
+  --il-leaf-2: oklch(58% 0.13 148);
+  --il-trunk: oklch(55% 0.07 55);
+  --il-sun: oklch(86% 0.16 88);
+  --il-sun-2: oklch(78% 0.15 68);
+  --il-roof: oklch(62% 0.17 32);
+  --il-wall: oklch(93% 0.06 92);
+  --il-wall-2: oklch(97% 0.025 95);
+  --il-window: oklch(82% 0.06 228);
+  --il-water: oklch(80% 0.08 225);
+  --il-water-2: oklch(70% 0.1 230);
+  --il-skin-1: oklch(84% 0.055 62);
+  --il-skin-2: oklch(72% 0.075 55);
+  --il-cheek: oklch(76% 0.11 18);
+  --il-uniform: oklch(72% 0.12 152);
+  --il-hijab: oklch(97.5% 0.01 150);
+  --il-dark: oklch(30% 0.04 163);
+  --il-path: oklch(91% 0.05 82);
+  --il-paper: oklch(99% 0.006 95);
+  --il-berry: oklch(64% 0.16 12);
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: var(--font-body);
+  --radius-card: 28px; --radius-input: 14px; --radius-pill: 999px; --rule-hair: 1px;
+  --shadow-card: 0 2px 0 oklch(25% 0.03 163 / 0.06), 0 12px 24px -12px oklch(25% 0.03 163 / 0.18);
+  --tracking-display: -0.025em;
+  --nav-h: 76px;
+}
